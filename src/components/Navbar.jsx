@@ -101,7 +101,7 @@ const Navbar = () => {
             rel="noopener noreferrer"
             className="hidden lg:flex items-center bg-red-600 hover:bg-red-700 text-white px-6 py-2.5 rounded-full font-semibold transition"
           >
-            Order Now
+            Order Now 🍕
           </a>
 
           {/* Mobile Toggle */}
