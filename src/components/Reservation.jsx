@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { FaCalendarAlt, FaClock, FaUsers } from "react-icons/fa";
+import reservationImg from "../assets/images/reservation.jpg";
 
 const Reservation = () => {
   return (
@@ -37,7 +38,7 @@ const Reservation = () => {
           >
 
             <img
-              src="/public/reservation.jpg"
+              src={reservationImg}
               alt="Reservation"
               className="rounded-3xl shadow-xl w-full h-137.5 object-cover"
             />
