@@ -37,7 +37,7 @@ const Reservation = () => {
           >
 
             <img
-              src="/src/assets/images/reservation.jpg"
+              src="/public/reservation.jpg"
               alt="Reservation"
               className="rounded-3xl shadow-xl w-full h-137.5 object-cover"
             />
